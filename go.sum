@@ -1,3 +1,5 @@
+github.com/alumigo/errors v0.0.1 h1:xlJ6mObj3KmoVpFhEwt1XITq9n/taEsibYtapbrX0Bk=
+github.com/alumigo/errors v0.0.1/go.mod h1:tiPo9uRGTvalDw8A/oVSFPO/o+Maw1bcQa4GqPVn4rQ=
 github.com/samber/lo v1.53.0 h1:t975lj2py4kJPQ6haz1QMgtId2gtmfktACxIXArw3HM=
 github.com/samber/lo v1.53.0/go.mod h1:4+MXEGsJzbKGaUEQFKBq2xtfuznW9oz/WrgyzMzRoM0=
 golang.org/x/text v0.43.0 h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=
